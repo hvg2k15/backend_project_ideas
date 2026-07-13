@@ -1,0 +1,380 @@
+
+AetherFlow is excellent because it teaches many concepts at once:
+
+Java backend
+gRPC
+REST
+Kubernetes
+Scheduling
+Heartbeats
+CI/CD
+Testing
+Observability
+
+The remaining projects should introduce one or two major concepts each, instead of repeating what AetherFlow already covers.
+
+Professional Backend & Distributed Systems Track
+
+I think this should be our final curriculum.
+
+Semester 1 — Production Backend Engineering
+Project 1 (Completed)
+
+AetherFlow
+
+Distributed Job Scheduler
+
+Difficulty: ⭐⭐⭐⭐☆
+
+Concepts
+
+REST
+gRPC
+Scheduler
+Worker
+Kubernetes
+PostgreSQL
+MongoDB
+Docker
+GitHub Actions
+Metrics
+Project 2
+LaunchPad
+Distributed Feature Flag Platform
+
+Think:
+
+LaunchDarkly
+Split.io
+
+Why?
+
+Almost every large tech company has an internal feature flag service.
+
+Apple definitely has one.
+
+Google has one.
+
+Meta has one.
+
+DoorDash has one.
+
+Uber has one.
+
+You'll learn
+
+Redis
+optimistic locking
+caching
+rollout strategies
+audit logging
+SDK design
+polling vs streaming
+WebSockets/SSE
+
+Architecture
+
+REST API
+
+↓
+
+Feature Service
+
+↓
+
+Redis Cache
+
+↓
+
+Postgres
+
+↓
+
+SDK
+
+Extensions
+
+percentage rollout
+user targeting
+A/B testing
+kill switch
+multivariate flags
+
+Difficulty
+
+⭐⭐⭐☆☆
+
+Project 3
+Pulse
+
+Notification Platform
+
+Think
+
+Firebase Cloud Messaging
+
+AWS SNS
+
+Apple Push Notification Service
+
+Learn
+
+queues
+
+Kafka
+
+retry policies
+
+dead letter queues
+
+email
+
+SMS
+
+push notifications
+
+webhooks
+
+Architecture
+
+API
+
+↓
+
+Kafka
+
+↓
+
+Workers
+
+↓
+
+Email
+
+↓
+
+SMS
+
+↓
+
+Push
+
+Difficulty
+
+⭐⭐⭐⭐☆
+
+Semester 2
+
+Infrastructure
+
+Project 4
+StreamForge
+
+Mini Kafka
+
+This will probably become the second flagship project.
+
+Concepts
+
+Producer
+
+Broker
+
+Topic
+
+Partition
+
+Offset
+
+Consumer Group
+
+Leader election
+
+Replication
+
+Storage
+
+Architecture
+
+Producer
+
+↓
+
+Broker
+
+↓
+
+Segment Files
+
+↓
+
+Consumer Groups
+
+Difficulty
+
+⭐⭐⭐⭐⭐
+
+Project 5
+CacheSphere
+
+Distributed Cache
+
+Redis inspired.
+
+Concepts
+
+TTL
+
+Replication
+
+LRU
+
+Consistent Hashing
+
+Replication
+
+Persistence
+
+Difficulty
+
+⭐⭐⭐⭐☆
+
+Semester 3
+
+Storage
+
+Project 6
+AtlasDB
+
+Distributed KV Store
+
+Inspired by
+
+DynamoDB
+
+Cassandra
+
+FoundationDB
+
+Concepts
+
+Replication
+
+Partitioning
+
+Quorum
+
+Read Repair
+
+Hinted Handoff
+
+Merkle Trees
+
+Difficulty
+
+⭐⭐⭐⭐⭐
+
+Project 7
+PebbleLite
+
+Storage Engine
+
+Inspired by
+
+RocksDB
+
+LevelDB
+
+Concepts
+
+MemTable
+
+WAL
+
+SSTables
+
+Compaction
+
+Bloom Filters
+
+Difficulty
+
+⭐⭐⭐⭐☆
+
+Semester 4
+
+Cloud Infrastructure
+
+Project 8
+EdgeProxy
+
+API Gateway
+
+Inspired by
+
+Envoy
+
+NGINX
+
+Learn
+
+Reverse Proxy
+
+JWT
+
+TLS
+
+Rate Limiting
+
+Circuit Breakers
+
+Retry Policies
+
+Project 9
+Nova Scheduler
+
+Mini Kubernetes Scheduler
+
+Learn
+
+Scheduling
+
+Affinity
+
+Anti-affinity
+
+Bin Packing
+
+Node Labels
+
+Taints
+
+Scoring
+
+Difficulty
+
+⭐⭐⭐⭐⭐
+
+Final Portfolio
+
+After these projects, she'll have something like:
+
+Backend Infrastructure Portfolio
+
+├── AetherFlow
+│
+├── LaunchPad
+│
+├── Pulse
+│
+├── StreamForge
+│
+├── CacheSphere
+│
+├── AtlasDB
+│
+├── PebbleLite
+│
+├── EdgeProxy
+│
+└── Nova Scheduler
